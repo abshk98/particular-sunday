@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A personal collection of music, art, reading and internet finds by Abhishek Patel.">
+  <meta name="description" content="Music, artists, reading, newsletters and internet finds worth keeping.">
   <title>Digital Garden | Abhishek Patel</title>
   <script>
     (() => {
@@ -16,6 +16,7 @@
     })();
   </script>
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./digital-garden.css">
 </head>
 
 <body>
@@ -46,7 +47,7 @@
     <nav class="navigation">
       <span class="nav-label">MENU</span>
       <a href="index.html" class="nav-link">Art</a>
-      <a href="about.html" class="nav-link">About</a>
+      <a href="about.html" class="nav-link">About me</a>
       <a href="things.html" class="nav-link">Things</a>
       <a href="digital-garden.html" class="nav-link active" aria-current="page">Digital Garden</a>
     </nav>
@@ -64,65 +65,248 @@
   <div class="sidebar-overlay" id="sidebarOverlay"></div>
 
   <main class="main-content">
-    <div class="page-content garden-page" id="garden-top">
+    <div class="page-content garden-page">
       <header class="garden-intro">
         <h1>Digital Garden</h1>
-        <p>A collection of things I've stumbled upon, fallen in love with, found useful or wanted to remember.</p>
-        <span class="garden-tended">Last tended: November 2026</span>
+        <p>Things I've found useful, enjoyed or wanted to remember. A small corner to keep them.</p>
       </header>
 
       <nav class="garden-index" aria-label="Digital Garden collections">
-        <a href="#soundtrack">The Soundtrack</a>
-        <a href="#art-shelf">The Art Shelf</a>
-        <a href="#reading-room">The Reading Room</a>
-        <a href="#internet-finds">Internet Finds</a>
-        <a href="#loose-thoughts">Loose Thoughts</a>
+        <a href="#soundtrack">01 <span>The Soundtrack</span></a>
+        <a href="#art-shelf">02 <span>The Art Shelf</span></a>
+        <a href="#the-inbox">03 <span>The Inbox</span></a>
+        <a href="#reading-room">04 <span>The Reading Room</span></a>
+        <a href="#internet-finds">05 <span>Internet Finds</span></a>
       </nav>
 
       <section class="garden-section" id="soundtrack">
         <div class="garden-section-heading">
+          <span class="garden-section-number">01 / MUSIC</span>
           <h2>The Soundtrack</h2>
+          <p>Music, saved from the years as they go by.</p>
         </div>
-        <div id="garden-soundtrack"></div>
+        <div class="garden-section-content">
+          <div class="wrapped-year-options" role="group" aria-label="Select a Spotify Wrapped year" data-wrapped-year-picker>
+            <button class="wrapped-year-option is-current" id="wrapped-year-button-2026" type="button" data-wrapped-year-button="2026" aria-controls="wrapped-year-panel-2026" aria-pressed="true">2026</button>
+            <button class="wrapped-year-option" id="wrapped-year-button-2021" type="button" data-wrapped-year-button="2021" aria-controls="wrapped-year-panel-2021" aria-pressed="false">2021</button>
+            <button class="wrapped-year-option" id="wrapped-year-button-2020" type="button" data-wrapped-year-button="2020" aria-controls="wrapped-year-panel-2020" aria-pressed="false">2020</button>
+            <button class="wrapped-year-option" id="wrapped-year-button-2018" type="button" data-wrapped-year-button="2018" aria-controls="wrapped-year-panel-2018" aria-pressed="false">2018</button>
+          </div>
+          <div class="wrapped-year-stage" data-wrapped-year-stage>
+          <article class="wrapped-year" id="wrapped-year-panel-2026" data-wrapped-year-panel="2026" role="region" aria-labelledby="wrapped-year-button-2026">
+            <header class="wrapped-year-heading">
+              <div>
+                <span class="kicker">LISTENING YEARBOOK</span>
+              </div>
+              <span class="wrapped-status">Details to be added</span>
+            </header>
+            <div class="wrapped-year-content">
+              <!-- Replace this with a locally stored Spotify Wrapped image when available. -->
+              <figure class="wrapped-artwork-placeholder">
+                <span>2026</span>
+                <figcaption>Spotify Wrapped image can go here.</figcaption>
+              </figure>
+              <div class="wrapped-listening-notes">
+                <p class="wrapped-placeholder-note">I don't have the listening data or Wrapped screenshots here yet, so nothing is filled in.</p>
+                <dl class="wrapped-stats">
+                  <div><dt>Total listening time</dt><dd>Not added yet</dd></div>
+                  <div><dt>Top artists</dt><dd>Not added yet</dd></div>
+                  <div><dt>Top songs</dt><dd>Not added yet</dd></div>
+                  <div><dt>Favourite albums</dt><dd>Not added yet</dd></div>
+                  <div><dt>Listening patterns</dt><dd>Not added yet</dd></div>
+                </dl>
+              </div>
+            </div>
+            <p class="wrapped-future-note">Future years can sit here in the same format.</p>
+          </article>
+          <article class="wrapped-year wrapped-history-year" id="wrapped-year-panel-2021" data-wrapped-year-panel="2021" role="region" aria-labelledby="wrapped-year-button-2021" hidden>
+            <header class="wrapped-year-heading">
+              <div>
+                <span class="kicker">LISTENING YEARBOOK</span>
+              </div>
+              <span class="wrapped-status">Spotify Wrapped archive</span>
+            </header>
+            <figure class="wrapped-history-figure">
+              <img src="./images/spotify21.png" alt="Spotify Wrapped 2021: top artists and songs, 20,514 minutes listened, and Pop rap as the top genre." width="1080" height="1920" decoding="async">
+            </figure>
+          </article>
+          <article class="wrapped-year wrapped-history-year" id="wrapped-year-panel-2020" data-wrapped-year-panel="2020" role="region" aria-labelledby="wrapped-year-button-2020" hidden>
+            <header class="wrapped-year-heading">
+              <div>
+                <span class="kicker">LISTENING YEARBOOK</span>
+              </div>
+              <span class="wrapped-status">Spotify Wrapped archive</span>
+            </header>
+            <figure class="wrapped-history-figure">
+              <img src="./images/spotify20-cropped.jpg" alt="Cropped Spotify Wrapped 2020 showing top artists and songs, 23,619 minutes listened, and Pop as the top genre." width="1030" height="1855" decoding="async">
+            </figure>
+          </article>
+          <article class="wrapped-year wrapped-history-year" id="wrapped-year-panel-2018" data-wrapped-year-panel="2018" role="region" aria-labelledby="wrapped-year-button-2018" hidden>
+            <header class="wrapped-year-heading">
+              <div>
+                <span class="kicker">LISTENING YEARBOOK</span>
+              </div>
+              <span class="wrapped-status">Spotify Wrapped archive</span>
+            </header>
+            <figure class="wrapped-history-figure">
+              <img src="./images/spotify18.png" alt="Spotify Wrapped 2018: top artists and songs, 21,653 minutes listened, and Pop as the top genre." width="1024" height="1024" decoding="async">
+            </figure>
+          </article>
+          </div>
+        </div>
       </section>
 
       <section class="garden-section" id="art-shelf">
         <div class="garden-section-heading">
+          <span class="garden-section-number">02 / ARTISTS</span>
           <h2>The Art Shelf</h2>
+          <p>A couple of artists whose work I admire.</p>
         </div>
-        <div id="garden-art-shelf"></div>
+        <div class="garden-section-content">
+          <ul class="garden-artist-list">
+            <li class="garden-artist-entry">
+              <div>
+                <h3><a href="https://www.kelogsloops.com/" target="_blank" rel="noopener noreferrer">Kelogsloops</a></h3>
+                <p>Love his dreamy art and the joy he brings to everything he does.</p>
+              </div>
+              <a class="garden-outbound-link" href="https://www.kelogsloops.com/" target="_blank" rel="noopener noreferrer">Portfolio ↗</a>
+            </li>
+            <li class="garden-artist-entry">
+              <div>
+                <h3><a href="https://www.evansenartstudio.com/" target="_blank" rel="noopener noreferrer">Andy Evansen</a></h3>
+                <p>Makes watercolours look ridiculously effortless. Hoping to attend one of his workshops someday.</p>
+              </div>
+              <a class="garden-outbound-link" href="https://www.evansenartstudio.com/" target="_blank" rel="noopener noreferrer">Portfolio ↗</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="garden-section" id="the-inbox">
+        <div class="garden-section-heading">
+          <span class="garden-section-number">03 / NEWSLETTERS</span>
+          <h2>The Inbox</h2>
+          <p>A few letters I don't mind making room for.</p>
+        </div>
+        <div class="garden-section-content">
+          <ul class="garden-newsletter-list">
+            <li>
+              <div>
+                <h3>Snail Mail</h3>
+                <p class="newsletter-byline">Matt D'Avella</p>
+                <p>My favourite newsletter so far. Sadly, no longer active tho. I still miss it.</p>
+              </div>
+              <a class="garden-outbound-link" href="https://newsletter.mattdavella.com/" target="_blank" rel="noopener noreferrer">Visit ↗</a>
+            </li>
+            <li>
+              <div>
+                <h3>The Daily Brief</h3>
+                <p class="newsletter-byline">Zerodha</p>
+                <p>A daily read on Indian markets and global business.</p>
+              </div>
+              <a class="garden-outbound-link" href="https://thedailybrief.zerodha.com/" target="_blank" rel="noopener noreferrer">Read ↗</a>
+            </li>
+            <li>
+              <div>
+                <h3>3-2-1</h3>
+                <p class="newsletter-byline">James Clear</p>
+                <p>Three ideas, two quotes and one question, every Thursday — from the guy who wrote <em>Atomic Habits</em>.</p>
+              </div>
+              <a class="garden-outbound-link" href="https://jamesclear.com/newsletter" target="_blank" rel="noopener noreferrer">Read ↗</a>
+            </li>
+            <li>
+              <div>
+                <h3>The Manual</h3>
+                <p class="newsletter-byline">Oliur</p>
+                <p>Monthly notes on creativity, business and interesting finds.</p>
+              </div>
+              <a class="garden-outbound-link" href="https://www.oliur.com/newsletter" target="_blank" rel="noopener noreferrer">Read ↗</a>
+            </li>
+          </ul>
+        </div>
       </section>
 
       <section class="garden-section" id="reading-room">
         <div class="garden-section-heading">
+          <span class="garden-section-number">04 / READING</span>
           <h2>The Reading Room</h2>
+          <p>Essays worth another visit.</p>
         </div>
-        <div id="garden-reading-room"></div>
+        <div class="garden-section-content">
+          <div class="reading-list">
+            <article class="reading-entry">
+              <span class="garden-entry-type">ESSAY</span>
+              <h3><a href="https://paulgraham.com/makersschedule.html" target="_blank" rel="noopener noreferrer">Maker's Schedule, Manager's Schedule ↗</a></h3>
+              <p class="reading-author">Paul Graham</p>
+              <p class="reading-note">A useful distinction between uninterrupted creative time and meeting-heavy days.</p>
+            </article>
+          </div>
+        </div>
       </section>
 
       <section class="garden-section" id="internet-finds">
         <div class="garden-section-heading">
+          <span class="garden-section-number">05 / AROUND THE WEB</span>
           <h2>Internet Finds</h2>
+          <p>Useful things, clever corners and small detours.</p>
         </div>
-        <div id="garden-internet-finds"></div>
-      </section>
-
-      <section class="garden-section" id="loose-thoughts">
-        <div class="garden-section-heading">
-          <h2>Loose Thoughts</h2>
+        <div class="garden-section-content">
+          <section class="internet-group">
+            <h3>Creators</h3>
+            <ul class="internet-list">
+              <li>
+                <a href="https://www.youtube.com/@KeoTsang" target="_blank" rel="noopener noreferrer">Keo Tsang ↗</a>
+                <p>Exactly the kind of humour I enjoy. Also, learnt to type faster and discovered Initial D thanks to him.</p>
+              </li>
+              <li>
+                <a href="https://www.youtube.com/@RudyMancuso" target="_blank" rel="noopener noreferrer">Rudy Mancuso ↗</a>
+                <p>Love the way he brings music and storytelling together.</p>
+              </li>
+            </ul>
+          </section>
+          <section class="internet-group">
+            <h3>Blog</h3>
+            <p class="internet-group-note">Wish I could write like this.</p>
+            <ul class="internet-list">
+              <li>
+                <a href="https://samarthbansal.com/" target="_blank" rel="noopener noreferrer">Samarth Bansal ↗</a>
+                <p>A personal website worth exploring.</p>
+              </li>
+              <li>
+                <a href="https://seths.blog/" target="_blank" rel="noopener noreferrer">Seth's Blog ↗</a>
+                <p>Short notes on ideas, work and the things worth paying attention to.</p>
+              </li>
+            </ul>
+          </section>
+          <section class="internet-group">
+            <h3>Tools &amp; experiments</h3>
+            <ul class="internet-list">
+              <li>
+                <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener noreferrer">Desmos ↗</a>
+                <p>Loved using this during my Master's.</p>
+              </li>
+              <li>
+                <a href="https://www.wolframalpha.com/" target="_blank" rel="noopener noreferrer">Wolfram Alpha ↗</a>
+                <p>Another favourite from my Master's days.</p>
+              </li>
+              <li>
+                <a href="https://asoftmurmur.com/" target="_blank" rel="noopener noreferrer">A Soft Murmur ↗</a>
+                <p>A really nice ambient sound generator.</p>
+              </li>
+              <li>
+                <a href="https://bendodson.com/projects/itunes-artwork-finder/" target="_blank" rel="noopener noreferrer">iTunes Artwork Finder ↗</a>
+                <p>A neat little tool for finding album artwork.</p>
+              </li>
+              <li>
+                <a href="https://monkeytype.com/" target="_blank" rel="noopener noreferrer">Monkeytype ↗</a>
+                <p>Monkey see, monkey type.</p>
+              </li>
+            </ul>
+          </section>
         </div>
-        <div id="garden-loose-thoughts"></div>
       </section>
-
-      <a class="garden-back-top" href="#garden-top">Back to the top ↑</a>
     </div>
   </main>
-
-  <div class="garden-lightbox" id="garden-lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true" hidden>
-    <button class="garden-lightbox-close" type="button" aria-label="Close image">×</button>
-    <img alt="">
-    <p class="garden-lightbox-caption"></p>
-  </div>
 
   <script src="./script.js"></script>
   <script src="./digital-garden.js"></script>

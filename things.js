@@ -39,7 +39,7 @@ const products = [
     category: "Hobbies",
     status: "owned",
     link: "https://www.cubelelo.com/products/rs3m-v5-3x3-cube-magnetic-dual-adjustment?variant=47710476173601",
-    image: "./Things%20page/rmbg-transparent.png"
+    image: "./images/moyu-rs3m-v5.png"
   },
   {
     name: "DJI Osmo Action 5 Pro",
@@ -61,33 +61,11 @@ const products = [
     status: "wishlist",
     link: "https://www.casio.com/in/watches/casio/product.MTP-E740-2A1V/",
     image: "https://www.casio.com/content/dam/casio/product-info/locales/in/en/timepiece/product/watch/M/MT/MTP/mtp-e740-2a1v/assets/MTP-E740-2A1V.png"
-  },
-  {
-    name: "Snake Plant",
-    category: "Plants",
-    status: "owned",
-    link: "",
-    image: ""
-  },
-  {
-    name: "Golden Pothos",
-    category: "Plants",
-    status: "owned",
-    link: "",
-    image: ""
-  },
-  {
-    name: "Spider Plant",
-    category: "Plants",
-    status: "owned",
-    link: "",
-    image: ""
   }
 ];
 
 const productGrid = document.getElementById("product-grid");
 const categoryFilters = document.getElementById("categories");
-const searchInput = document.getElementById("search");
 const productCount = document.getElementById("product-count");
 const sectionTitle = document.getElementById("section-title");
 
@@ -137,12 +115,10 @@ function renderCategories() {
 }
 
 function renderProducts() {
-  const query = searchInput.value.trim().toLowerCase();
   const filteredProducts = products.filter((product) => {
     const matchesStatus = selectedStatus === "all" || product.status === selectedStatus;
     const matchesCategory = selectedCategory === "all" || product.category === selectedCategory;
-    const matchesSearch = `${product.name} ${product.category}`.toLowerCase().includes(query);
-    return matchesStatus && matchesCategory && matchesSearch;
+    return matchesStatus && matchesCategory;
   });
 
   const statusTitle = selectedStatus === "owned"
@@ -205,8 +181,6 @@ document.querySelectorAll("[data-status]").forEach((button) => {
     renderProducts();
   });
 });
-
-searchInput.addEventListener("input", renderProducts);
 
 renderCategories();
 renderProducts();

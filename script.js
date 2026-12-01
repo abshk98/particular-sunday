@@ -24,36 +24,6 @@ themeToggle.addEventListener("click", () => {
 
 updateThemeToggle();
 
-const questCount = document.querySelector("[data-quest-count]");
-
-if (questCount) {
-  const countKey = "side-quest-count";
-  const previousCount = Number(localStorage.getItem(countKey));
-  let nextCount = Math.floor(Math.random() * 9999) + 1;
-
-  if (nextCount === previousCount) {
-    nextCount = (nextCount % 9999) + 1;
-  }
-
-  localStorage.setItem(countKey, String(nextCount));
-  questCount.textContent = nextCount.toLocaleString();
-}
-
-const renaissanceSection = document.getElementById("renaissance");
-
-if (renaissanceSection && "IntersectionObserver" in window) {
-  const skillObserver = new IntersectionObserver((entries) => {
-    if (entries.some((entry) => entry.isIntersecting)) {
-      renaissanceSection.classList.add("is-visible");
-      skillObserver.disconnect();
-    }
-  }, { threshold: 0.15 });
-
-  skillObserver.observe(renaissanceSection);
-} else {
-  renaissanceSection?.classList.add("is-visible");
-}
-
 const sidebar = document.getElementById("sidebar");
 const menuButton = document.getElementById("menuButton");
 const closeButton = document.getElementById("closeButton");
